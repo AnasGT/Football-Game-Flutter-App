@@ -1,0 +1,7 @@
+# Flutter platform scaffolding is generated code: keep it out of GitHub's language stats
+code/android/** linguist-vendored
+code/ios/** linguist-vendored
+code/linux/** linguist-vendored
+code/macos/** linguist-vendored
+code/windows/** linguist-vendored
+code/web/** linguist-vendored
